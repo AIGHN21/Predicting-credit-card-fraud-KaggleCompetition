@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # project_name
 
 ## Mô tả
@@ -17,3 +18,6 @@ python src/preprocess.py
 python src/train.py
 python src/evaluate.py
 ```
+=======
+# Predicting-credit-card-fraud-KaggleCompetition
+>>>>>>> b297bd5e64f3b71fec0121072979c972719934df
