@@ -1,0 +1,75 @@
+{
+  "features": [
+    "velocity_count_last_24h",
+    "customer_age",
+    "cvv_retry_count",
+    "velocity_score",
+    "merchant_risk_score",
+    "is_foreign_transaction",
+    "is_new_merchant",
+    "used_vpn",
+    "ip_country_mismatch",
+    "billing_shipping_mismatch"
+  ],
+  "categorical_features": [
+    "is_foreign_transaction",
+    "is_new_merchant",
+    "used_vpn",
+    "ip_country_mismatch",
+    "billing_shipping_mismatch"
+  ],
+  "metrics": {
+    "xgboost": {
+      "cv": {
+        "accuracy": {
+          "train": 0.9043238766121796,
+          "validation": 0.8513994324667994
+        },
+        "f1_macro": {
+          "train": 0.9023313333522391,
+          "validation": 0.8484498220901081
+        },
+        "roc_auc": {
+          "train": 0.968374979912553,
+          "validation": 0.9262897911311067
+        },
+        "log_loss": {
+          "train": 0.23382485508918763,
+          "validation": 0.3440260887145996
+        }
+      },
+      "oof": {
+        "accuracy": 0.8513994529581476,
+        "f1": 0.8273099364277627,
+        "roc_auc": 0.9262484472581061,
+        "log_loss": 0.3440261781215668
+      }
+    },
+    "lightgbm": {
+      "cv": {
+        "accuracy": {
+          "train": 0.8955749534809705,
+          "validation": 0.852673247614352
+        },
+        "f1_macro": {
+          "train": 0.893417281945635,
+          "validation": 0.8497566974924007
+        },
+        "roc_auc": {
+          "train": 0.9626270312856345,
+          "validation": 0.9288968256286498
+        },
+        "log_loss": {
+          "train": 0.25067745525046037,
+          "validation": 0.33584282214365074
+        }
+      },
+      "oof": {
+        "accuracy": 0.8526733860391922,
+        "f1": 0.828835103604388,
+        "roc_auc": 0.9288306327886617,
+        "log_loss": 0.335842942451094
+      }
+    }
+  }
+}
